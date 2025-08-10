@@ -1,0 +1,51 @@
+.drop-down{
+   margin-top: 10px;
+       display: flex;
+       gap: 30px;
+       
+         align-items: center;
+            justify-content: center;
+            
+}
+.drop-down p{
+    font-size: 20px;
+    font-weight: 400;
+       color: white;
+       
+}
+
+.drop-down select{
+     outline: none;
+     border: none;
+    width: 50px;
+    height: 25px;
+     background-color: white;
+     color: rgb(236, 35, 9);
+        
+}
+
+
+  @media (max-width:1115px) {
+.drop-down{
+   gap: 15px;
+   
+}
+.drop-down p{font-size: 18px;}
+.drop-down select{
+   width: 39px;
+}
+
+  }
+
+
+
+  @media(max-width:840px){
+    .drop-down{gap: 10px;}
+             .drop-down p{
+               text-align: center;
+             }
+             .drop-down select{
+               width: 45px;
+             }
+            
+  }

@@ -1,0 +1,65 @@
+.show-weather {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    flex-direction: column;
+    padding: 5px;
+}
+
+.show-weather-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.show-weather-container div {
+    display: flex;
+    gap: 2rem;
+}
+
+.show-weather-container div img {
+    height: 30px;
+    border: 10px;
+}
+
+.show-weather-container div .temperature {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.show-weather p {
+    font-size: 20px;
+    font-size: 500;
+    color: white;
+}
+
+.show-weather .location{
+    color: white;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.weather-conditions {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 4rem;
+}
+
+.weather-conditions div p {
+    font-size: 14px;
+    font-weight: 200;
+    color: white;
+}
+
+.weather-conditions div h3 {
+    font-size: 24px;
+    font-weight: 500;
+    color: white;
+}
+
+.weather-display {
+    margin-top: 10px;
+    text-align: center;
+    width: 100%;
+}

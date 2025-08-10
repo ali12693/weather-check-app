@@ -1,0 +1,125 @@
+.single-day-fore-cast {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 12px;
+  justify-items: center;
+  box-sizing: border-box;
+}
+
+.single-day-fore-cast-container {
+  height: 230px;
+  width: 220px;
+  background-color: rgb(40, 42, 48);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+.single-day-fore-cast-container img {
+ height: 80px;
+  
+}
+
+.single-day-fore-cast-container .forecast-grid {
+        margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  row-gap: 10px;
+  width: 100%;
+  align-items: center;
+  justify-items: center;
+  box-sizing: border-box;
+}
+
+.single-day-fore-cast-container .forecast-grid .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.single-day-fore-cast-container .forecast-grid .item h3 {
+
+  margin: 0;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 300;
+  text-align: center;
+}
+
+.single-day-fore-cast-container .forecast-grid .item p {
+  margin: 4px 0 0 0;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 200;
+  text-align: center;
+}
+
+  @media (max-width:1120px) {
+   .single-day-fore-cast{
+      gap: 10px;
+      padding: 5px;
+   }
+
+  }
+
+   @media (max-width:1115px){
+    .single-day-fore-cast{
+        grid-template-columns: repeat(2,1fr);
+        gap: 10px;
+    }
+    .single-day-fore-cast-container img {
+ height: 50px;
+  
+}
+.single-day-fore-cast-container{
+        height: 180px;
+        width: 200px;
+}
+.single-day-fore-cast-container .forecast-grid{
+        margin-top: 5px;
+row-gap: 10px;
+}
+  }
+
+
+    @media(max-width:840px){
+          .single-day-fore-cast{
+                     grid-template-columns: repeat(2,1fr);
+          }
+  }
+
+    @media(max-width:590px){
+          .single-day-fore-cast{
+                     display: flex;
+                     flex-wrap: wrap;
+                     justify-content: flex-start;
+                     align-items: start;
+          }
+  }
+
+   @media(max-width:475px){
+        .single-day-fore-cast-container{
+                width: 90%;
+        height: 160px;
+        }
+        
+        .single-day-fore-cast{
+                display: flex;
+                  justify-content: center;
+                  align-items: center;
+                flex-wrap: wrap;
+                width: 100%;
+                    height: 500px;
+                    gap: 5px;
+               
+        }
+       
+}
+
+
+
